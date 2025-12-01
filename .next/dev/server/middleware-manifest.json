@@ -1,6 +1,41 @@
 {
   "version": 3,
-  "middleware": {},
-  "sortedMiddleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/_fc830e13._.js",
+        "server/edge/chunks/dda25_@clerk_shared_dist_runtime_6b9156c7._.js",
+        "server/edge/chunks/183f0_@clerk_backend_dist_06ea337f._.js",
+        "server/edge/chunks/25606_@clerk_nextjs_dist_esm_6bb4cb1a._.js",
+        "server/edge/chunks/16581_cookie_dist_index_bc7ca319.js",
+        "server/edge/chunks/[root-of-the-server]__f2b15f93._.js",
+        "server/edge/chunks/turbopack-edge-wrapper_30c18770.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*))(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)"
+        },
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/(api|trpc))(.*)(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/(api|trpc)(.*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ul1LnUxY3MmyuGAysZA0D5USacwzRVhRy2TLjFERVEw=",
+        "__NEXT_PREVIEW_MODE_ID": "00459ecfd732227fae7883e5c11d596b",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "d04a915c035f127e9ec3806dbf556c2c1597d084a9c4b8494f75df481648fa6b",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "305e6ca6b0b9af152a574bc3d150a9a602bf7ca9997ed94117d6c8962c3f4d03"
+      }
+    }
+  },
+  "sortedMiddleware": [
+    "/"
+  ],
   "functions": {}
 }
